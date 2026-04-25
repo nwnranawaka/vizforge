@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-gold: var(--brand-accent, #C9A84C);
+  --color-dark: #0a0a0a;
+  --color-dark-alt: #0c0c0c;
+  --color-card: #141414;
+}
+
+body {
+  @apply bg-dark text-[#F5F5F5] font-sans antialiased;
+}
+
+h1, h2, h3, h4 {
+  @apply font-serif;
+}
+
+.gold-glow {
+  box-shadow: 0 0 15px rgba(201, 168, 76, 0.3);
+}
+
+.glass {
+  @apply bg-card/80 backdrop-blur-md border border-white/10;
+}
+
+input, select, textarea {
+  @apply bg-dark border border-white/10 rounded-lg p-2 focus:border-gold outline-none transition-all;
+}
+
+button {
+  @apply transition-all duration-300;
+}
+
+.step-indicator {
+  @apply flex items-center justify-center w-8 h-8 rounded-full border border-gold text-gold text-sm font-bold;
+}
+
+.step-active {
+  @apply bg-gold text-dark;
+}
+

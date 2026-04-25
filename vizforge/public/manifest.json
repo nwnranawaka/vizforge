@@ -1,0 +1,17 @@
+{
+  "name": "VizForge",
+  "short_name": "VizForge",
+  "description": "AI Product Photography — Instant. Commercial. Yours.",
+  "start_url": "/#tool",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
